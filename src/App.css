@@ -1,0 +1,40 @@
+.powered-by-company {
+  color: #003366;
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.mobile-powered-by-company {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .mobile-powered-by-company {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100vw;
+    background: #003366;
+    color: #fff;
+    text-align: center;
+    padding: 0.5rem 0;
+    font-size: 0.95rem;
+    z-index: 9999;
+  }
+}
+
+/* Hide the Elfsight free badge and toolbar */
+.elfsight-app [class*="eapps-widget-toolbar"],
+.elfsight-app [class*="eapps-widget-badge"],
+.elfsight-app [class*="eapps-link"] {
+  display: none !important;
+}
+
+/* Optional: force the widget background to white and rounded */
+.elfsight-app-8f78a73b-ab8c-49b0-9b68-37847c9465ac {
+  background: #fff !important;
+  border-radius: 1rem;
+  padding: 1rem 0;
+} 

@@ -1,0 +1,24 @@
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Allow specific important pages
+Allow: /packages/
+Allow: /blog/
+Allow: /about/
+Allow: /contact/
+Allow: /destinations/
+Allow: /categories/
+
+# Disallow sensitive areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /dashboard/
+Disallow: /user/
+Disallow: /booking/
+Disallow: /payment/
+Disallow: /checkout/
+
+# Sitemap location
+Sitemap: https://trippyindia.com/sitemap.xml

@@ -1,0 +1,171 @@
+<mxfile host="app.diagrams.net" modified="2024-03-19T12:00:00.000Z" agent="Mozilla/5.0" version="21.7.5" etag="your-etag" type="device">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0"/>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0"/>
+        
+        <!-- System Overview -->
+        <mxCell id="system-overview" value="Open Door Expeditions - SYSTEM ARCHITECTURE" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="240" y="40" width="680" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Client Layer -->
+        <mxCell id="client-layer" value="Client Layer" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#E3F2FD;strokeColor=#1976D2;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="40" y="100" width="280" height="400" as="geometry"/>
+        </mxCell>
+
+        <!-- Frontend Components -->
+        <mxCell id="frontend-components" value="Frontend Components" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#E3F2FD;strokeColor=#1976D2;" vertex="1" parent="client-layer">
+          <mxGeometry x="10" y="40" width="260" height="340" as="geometry"/>
+        </mxCell>
+
+        <!-- Frontend Components (Expanded) -->
+        <mxCell id="frontend-components-expanded" value="Frontend Components&#xa;Core Application: App.jsx, main.jsx, Layout.jsx, index.html&#xa;Pages: Home, About, Contact, Blog, Terms & Conditions, Privacy Policy, User Dashboard, Booking Page, Booking Success Page, Booking Confirmation Page, Auth (Login, Register, Forgot Password), Treks, Spiritual, Backpacking, Chardham, Destination, Corporate Trips, Trippy Girls Only Trips, Work With Us, Travel Coupon, Under Maintenance, Coming Soon&#xa;Components: Header, Footer, MobileNav, TabNavigation, TravelCard, TravelListingPage, TravelThemeCard, Destination, Carousel, RouteMap, BookingComponent, BookingAuthFlow, BookingConfirmationModal, PaymentButton, Loader, ErrorBoundary, Newsletter, Testimonial, FAQ, ProfileCompletionModal, ProtectedRoute, QueryForm, RecognitionsSection, FloatingWhatsApp, GridImage, Extra, CityTab, Tabs, ScrollTabs, ScrollToTop, OptimizedImage, MenuPage, MobileFilter, Banner, Banner2, Another, ChardhamSlider, Chardham FAQ, charDhamCards, TrekOverview, TrekDetails&#xa;Context/State: AuthContext, LoadingContext, BookingContext, UIContext, Custom Hooks (useAuth, useBooking, useAPI, etc.)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="frontend-components">
+          <mxGeometry x="10" y="240" width="240" height="400" as="geometry"/>
+        </mxCell>
+
+        <!-- Database Layer -->
+        <mxCell id="database-layer" value="Database Layer" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#F3E5F5;strokeColor=#7B1FA2;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="840" y="100" width="280" height="400" as="geometry"/>
+        </mxCell>
+
+        <!-- Database Collections -->
+        <mxCell id="database-collections" value="MongoDB Collections" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#F3E5F5;strokeColor=#7B1FA2;" vertex="1" parent="database-layer">
+          <mxGeometry x="10" y="40" width="260" height="340" as="geometry"/>
+        </mxCell>
+
+        <!-- API Layer -->
+        <mxCell id="api-layer" value="API Layer" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#E8F5E9;strokeColor=#388E3C;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="440" y="100" width="280" height="400" as="geometry"/>
+        </mxCell>
+
+        <!-- API Services -->
+        <mxCell id="api-services" value="API Services" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#E8F5E9;strokeColor=#388E3C;" vertex="1" parent="api-layer">
+          <mxGeometry x="10" y="40" width="260" height="340" as="geometry"/>
+        </mxCell>
+
+        <!-- API Services (Expanded) -->
+        <mxCell id="api-services-expanded" value="API Services&#xa;authService.js (Login, Register, Session, Password Reset)&#xa;bookingService.js (Booking, Payment, Confirmation)&#xa;destinationService.js (Get Destinations, Get Packages, Availability)&#xa;paymentService.js (Payment Gateway, Transaction, Refund)&#xa;dataService.js (Fetch Data, Caching)&#xa;api.js (Base API Config, Interceptors)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="api-services">
+          <mxGeometry x="10" y="240" width="240" height="180" as="geometry"/>
+        </mxCell>
+
+        <!-- Connections -->
+        <mxCell id="client-api-conn" value="" style="endArrow=classic;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="client-layer" target="api-layer">
+          <mxGeometry width="50" height="50" relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="api-db-conn" value="" style="endArrow=classic;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="api-layer" target="database-layer">
+          <mxGeometry width="50" height="50" relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Database Tables -->
+        <mxCell id="users-table" value="Users Collection&#xa;├── _id: ObjectId (PK)&#xa;├── email: String (Unique)&#xa;├── password: String (Hashed)&#xa;├── firstName: String&#xa;├── lastName: String&#xa;├── phone: String&#xa;├── role: String&#xa;└── timestamps" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="database-collections">
+          <mxGeometry x="10" y="40" width="240" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="destinations-table" value="Destinations Collection&#xa;├── _id: ObjectId (PK)&#xa;├── title: String&#xa;├── location: String&#xa;├── duration: String&#xa;├── price: String&#xa;├── category: String&#xa;├── imageUrl: String&#xa;└── timestamps" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="database-collections">
+          <mxGeometry x="10" y="180" width="240" height="120" as="geometry"/>
+        </mxCell>
+
+        <!-- Frontend Components Details -->
+        <mxCell id="core-app" value="Core Application&#xa;├── App.jsx&#xa;├── Router Configuration&#xa;└── Global Providers" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="frontend-components">
+          <mxGeometry x="10" y="40" width="240" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="components" value="Component Library&#xa;├── UI Components&#xa;├── Business Components&#xa;└── Utility Components" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="frontend-components">
+          <mxGeometry x="10" y="140" width="240" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- API Services Details -->
+        <mxCell id="auth-service" value="Authentication Service&#xa;├── Login/Register&#xa;├── Password Reset&#xa;└── Session Management" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="api-services">
+          <mxGeometry x="10" y="40" width="240" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="booking-service" value="Booking Service&#xa;├── Package Booking&#xa;├── Payment Processing&#xa;└── Confirmation Management" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="api-services">
+          <mxGeometry x="10" y="140" width="240" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- Database Collections (Expanded) -->
+        <mxCell id="bookings-table" value="Bookings Collection&#xa;_id: ObjectId (PK)&#xa;userId: ObjectId (FK)&#xa;destinationId: ObjectId (FK)&#xa;bookingDate: Date&#xa;travelDate: Date&#xa;numberOfPeople: Number&#xa;totalAmount: Number&#xa;status: String&#xa;paymentStatus: String&#xa;timestamps" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="database-collections">
+          <mxGeometry x="10" y="320" width="240" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="payments-table" value="Payments Collection&#xa;_id: ObjectId (PK)&#xa;bookingId: ObjectId (FK)&#xa;amount: Number&#xa;paymentMethod: String&#xa;transactionId: String&#xa;status: String&#xa;timestamps" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="database-collections">
+          <mxGeometry x="10" y="440" width="240" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="reviews-table" value="Reviews Collection&#xa;_id: ObjectId (PK)&#xa;userId: ObjectId (FK)&#xa;destinationId: ObjectId (FK)&#xa;rating: Number&#xa;comment: String&#xa;isVerified: Boolean&#xa;timestamps" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="database-collections">
+          <mxGeometry x="10" y="540" width="240" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="blogs-table" value="Blogs Collection&#xa;_id: ObjectId (PK)&#xa;title: String&#xa;content: String&#xa;author: ObjectId (FK)&#xa;imageUrl: String&#xa;tags: [String]&#xa;isPublished: Boolean&#xa;timestamps" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="database-collections">
+          <mxGeometry x="10" y="640" width="240" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="contacts-table" value="Contacts Collection&#xa;_id: ObjectId (PK)&#xa;name: String&#xa;email: String&#xa;phone: String&#xa;message: String&#xa;status: String&#xa;timestamps" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="database-collections">
+          <mxGeometry x="10" y="740" width="240" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="newsletters-table" value="Newsletters Collection&#xa;_id: ObjectId (PK)&#xa;email: String (Unique)&#xa;isActive: Boolean&#xa;timestamps" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="database-collections">
+          <mxGeometry x="10" y="820" width="240" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Relationships -->
+        <mxCell id="rel-bookings-users" value="" style="endArrow=block;html=1;dashed=0;strokeColor=#1976D2;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="bookings-table" target="users-table">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel-bookings-destinations" value="" style="endArrow=block;html=1;dashed=0;strokeColor=#7B1FA2;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="bookings-table" target="destinations-table">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel-reviews-users" value="" style="endArrow=block;html=1;dashed=0;strokeColor=#1976D2;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="reviews-table" target="users-table">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel-reviews-destinations" value="" style="endArrow=block;html=1;dashed=0;strokeColor=#7B1FA2;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="reviews-table" target="destinations-table">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel-payments-bookings" value="" style="endArrow=block;html=1;dashed=0;strokeColor=#388E3C;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="payments-table" target="bookings-table">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel-blogs-users" value="" style="endArrow=block;html=1;dashed=0;strokeColor=#1976D2;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="blogs-table" target="users-table">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- Detailed Flow -->
+        <mxCell id="detailed-flow" value="Detailed Flow&#xa;User interacts with Pages/Components → Context/State → API Services → Database&#xa;Data flows back from Database → API Services → Context/State → Components/Pages" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=14;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="600" y="600" width="500" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legend" value="Legend&#xa;├── Frontend Layer: Light Blue&#xa;├── API Layer: Light Green&#xa;├── Database Layer: Light Purple&#xa;└── Security Layer: Light Red" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="40" y="520" width="240" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- Deployment Layer -->
+        <mxCell id="deployment-layer" value="Deployment Layer" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#FFF3E0;strokeColor=#FF9800;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="40" y="920" width="340" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="deployment-details" value="Build Process: Vite, Tailwind, PostCSS&#xa;CI/CD Pipeline: Code Quality, Automated Testing, Deployment Automation&#xa;Hosting: CDN, Load Balancer, Server Configuration" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;" vertex="1" parent="deployment-layer">
+          <mxGeometry x="10" y="40" width="320" height="160" as="geometry"/>
+        </mxCell>
+
+        <!-- Security Layer -->
+        <mxCell id="security-layer" value="Security Layer" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#FFEBEE;strokeColor=#D32F2F;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="420" y="920" width="340" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="security-details" value="Authentication: JWT, Session Handling, OAuth&#xa;Data Protection: Input Validation, XSS Prevention, CSRF Protection&#xa;API Security: Rate Limiting, Request Validation, Error Handling&#xa;Payment Security: PCI Compliance, Encryption, Fraud Prevention" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;" vertex="1" parent="security-layer">
+          <mxGeometry x="10" y="40" width="320" height="160" as="geometry"/>
+        </mxCell>
+
+        <!-- Optimization Layer -->
+        <mxCell id="optimization-layer" value="Optimization Layer" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#FFFDE7;strokeColor=#FBC02D;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="800" y="920" width="340" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="optimization-details" value="Code Optimization: Code Splitting, Tree Shaking, Bundle Optimization&#xa;Asset Optimization: Image Optimization, Font Loading, Resource Compression&#xa;Caching Strategy: Browser Caching, Service Worker, CDN Integration&#xa;Performance Monitoring: Metrics, Error Tracking, User Analytics" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;" vertex="1" parent="optimization-layer">
+          <mxGeometry x="10" y="40" width="320" height="160" as="geometry"/>
+        </mxCell>
+
+        <!-- Legend Update -->
+        <mxCell id="legend-update" value="Legend Additions&#xa;Deployment Layer: Light Orange&#xa;Security Layer: Light Red&#xa;Optimization Layer: Light Yellow" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="320" y="1160" width="340" height="80" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile> 
